@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ════════════════════════════════════════
+         BRAND PALETTE
+         ════════════════════════════════════════ -->
+
+    <!-- Amber / Gold — primary accent -->
+    <color name="amber_400">#C8A94E</color>
+    <color name="amber_400_alpha">#33C8A94E</color>
+    <color name="amber_300">#D4BB74</color>
+    <color name="amber_600">#A8891E</color>
+
+    <!-- Navy — backgrounds -->
+    <color name="navy_950">#0B0F1A</color>   <!-- bg_primary   — deepest background -->
+    <color name="navy_900">#111827</color>   <!-- bg_surface   — card surfaces -->
+    <color name="navy_800">#131C2E</color>   <!-- bg_secondary — input fields -->
+    <color name="navy_700">#1A2540</color>   <!-- bg_tertiary  — placeholder fills -->
+    <color name="navy_600">#1C2336</color>   <!-- border_subtle -->
+    <color name="navy_500">#2A3A5C</color>   <!-- border_medium -->
+
+    <!-- ════════════════════════════════════════
+         SEMANTIC BACKGROUND TOKENS
+         ════════════════════════════════════════ -->
+
+    <color name="bg_primary">@color/navy_950</color>
+    <color name="bg_surface">@color/navy_900</color>
+    <color name="bg_secondary">@color/navy_800</color>
+    <color name="bg_tertiary">@color/navy_700</color>
+
+    <!-- ════════════════════════════════════════
+         BORDER TOKENS
+         ════════════════════════════════════════ -->
+
+    <color name="border_subtle">@color/navy_600</color>
+    <color name="border_medium">@color/navy_500</color>
+
+    <!-- ════════════════════════════════════════
+         TEXT TOKENS
+         ════════════════════════════════════════ -->
+
+    <color name="text_primary">#E2E8F8</color>    <!-- Main headings, titles -->
+    <color name="text_secondary">#9AA3BE</color>  <!-- Body copy, notes -->
+    <color name="text_muted">#7382A6</color>      <!-- Labels, hints, metadata -->
+    <color name="text_subtle">#3A4560</color>     <!-- Placeholder text, dates -->
+
+    <!-- ════════════════════════════════════════
+         STATUS — COMPLETED (green)
+         ════════════════════════════════════════ -->
+
+    <color name="status_completed_bg">#0C2318</color>      <!-- Card background tint -->
+    <color name="status_completed_text">#2D7A5A</color>    <!-- Chip / badge text -->
+    <color name="accent_completed">#2D7A5A</color>         <!-- Left accent bar -->
+
+    <!-- ════════════════════════════════════════
+         STATUS — IN PROGRESS (amber/gold)
+         ════════════════════════════════════════ -->
+
+    <color name="status_progress_bg">#2B1F08</color>       <!-- Card background tint -->
+    <color name="status_progress_text">#C8A94E</color>     <!-- Chip / badge text -->
+    <color name="accent_progress">#C8A94E</color>          <!-- Left accent bar -->
+
+    <!-- ════════════════════════════════════════
+         STATUS — PLAN TO WATCH (blue)
+         ════════════════════════════════════════ -->
+
+    <color name="status_plan_bg">#0C1A30</color>           <!-- Card background tint -->
+    <color name="status_plan_text">#3A6FB5</color>         <!-- Chip / badge text -->
+    <color name="accent_plan">#3A6FB5</color>              <!-- Left accent bar -->
+
+    <!-- ════════════════════════════════════════
+         ERROR / DESTRUCTIVE (delete button)
+         ════════════════════════════════════════ -->
+
+    <color name="error_text">#B04060</color>
+    <color name="error_border">#3A1A2A</color>
+    <color name="error_bg">#1C1220</color>
+
+    <!-- ════════════════════════════════════════
+         NAVIGATION BAR
+         ════════════════════════════════════════ -->
+
+    <color name="nav_active">#C8A94E</color>       <!-- Active icon + label -->
+    <color name="nav_inactive">#3A4560</color>     <!-- Inactive icon + label -->
+
+    <!-- ════════════════════════════════════════
+         MATERIAL THEME REQUIRED COLORS
+         (referenced by themes.xml)
+         ════════════════════════════════════════ -->
+
+    <color name="colorPrimary">@color/amber_400</color>
+    <color name="colorPrimaryVariant">@color/amber_600</color>
+    <color name="colorOnPrimary">@color/navy_950</color>
+    <color name="colorSecondary">@color/amber_300</color>
+    <color name="colorOnSecondary">@color/navy_950</color>
+    <color name="colorBackground">@color/navy_950</color>
+    <color name="colorOnBackground">@color/text_primary</color>
+    <color name="colorSurface">@color/navy_900</color>
+    <color name="colorOnSurface">@color/text_primary</color>
+    <color name="colorError">#B04060</color>
+    <color name="colorOnError">#FFFFFF</color>
+
+    <!-- ════════════════════════════════════════
+         LEGACY / SYSTEM (keep for compatibility)
+         ════════════════════════════════════════ -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>

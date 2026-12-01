@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nama aplikasi -->
+    <string name="app_name">WatchList</string>
+
+    <!-- Navigasi bawah -->
+    <string name="nav_home">Utama</string>
+    <string name="nav_add">Tambah</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Home Fragment -->
+    <string name="label_my_collection">Koleksi Saya</string>
+    <string name="hint_search">Cari tajuk…</string>
+    <string name="empty_state">Tiada filem lagi.\nKetik Tambah untuk bermula.</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_plan">Sedia Ditonton</string>
+    <string name="filter_progress">Dalam Proses</string>
+    <string name="filter_completed">Selesai</string>
+    <string name="btn_add">Tambah</string>
+
+    <!-- Add / Edit Fragment -->
+    <string name="title_add_movie">Tambah Filem</string>
+    <string name="title_edit_movie">Edit Entri</string>
+    <string name="subtitle_add">Isi butiran di bawah</string>
+    <string name="label_back">Kembali</string>
+    <string name="hint_title">Tajuk *</string>
+    <string name="hint_director">Pengarah</string>
+    <string name="hint_year">Tahun</string>
+    <string name="hint_genre">Genre</string>
+    <string name="hint_poster_url">URL Poster (pilihan)</string>
+    <string name="hint_notes">Nota peribadi</string>
+    <string name="label_status">STATUS</string>
+    <string name="label_rating">PENILAIAN</string>
+    <string name="chip_plan_to_watch">Sedia Ditonton</string>
+    <string name="chip_in_progress">Dalam Proses</string>
+    <string name="chip_completed">Selesai</string>
+    <string name="btn_save">Simpan ke Koleksi</string>
+    <string name="btn_save_changes">Simpan Perubahan</string>
+    <string name="btn_delete_entry">Padam Entri</string>
+    <string name="error_title_required">Tajuk wajib diisi</string>
+    <string name="toast_added">Berjaya ditambah</string>
+    <string name="toast_updated">Berjaya dikemas kini</string>
+    <string name="toast_deleted">Dipadam</string>
+    <string name="hint_save_info">Filem anda akan disimpan ke Firebase dan disinkronkan serta-merta.</string>
+
+    <!-- Maklumat Fragment -->
+    <string name="label_rating_detail">PENILAIAN</string>
+    <string name="label_status_detail">STATUS</string>
+    <string name="label_stars_detail">BINTANG</string>
+    <string name="label_genre_section">GENRE</string>
+    <string name="label_notes_section">NOTA PERIBADI</string>
+    <string name="label_added_on">DITAMBAH PADA</string>
+    <string name="placeholder_no_notes">Tiada nota ditambah.</string>
+    <string name="placeholder_no_genre">—</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Padam</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_poster">Poster filem</string>
+    <!-- Maklumat Fragment — Kongi Video -->
+    <string name="btn_share">Kongsi</string>
+    <string name="share_template">🎬 %1$s\nDirector: %2$s\nGenre: %3$s\nStatus: %4$s\nRating: %5$s ⭐\n\nShared from WatchList</string>
+    <string name="unknown">Tidak Diketahui</string>
+    <string name="not_rated">Belum Dinilai</string>
+
+    <!-- Label untuk status -->
+    <string name="status_watched">Ditonton</string>
+    <string name="status_watching">Menonton</string>
+    <string name="status_want">Mahu</string>
+
+    <!-- Profil Fragment -->
+    <string name="label_your_stats">Statistik Anda</string>
+    <string name="profile_title">Profil</string>
+    <string name="profile_name">Jonathan T.</string>
+    <string name="profile_handle">@jtookg</string>
+    <string name="profile_since">Menjejak sejak Jan 2024</string>
+    <string name="profile_initials">JT</string>
+    <string name="stat_total">JUMLAH</string>
+    <string name="stat_watched">DITONTON</string>
+    <string name="stat_watching">SEDANG DITONTON</string>
+    <string name="stat_avg_rating">PURATA PENILAIAN</string>
+    <string name="stat_plan">SEDIA DITONTON</string>
+    <string name="stat_plan_suffix">filem dalam senarai tontonan anda</string>
+    <string name="label_top_genres">GENRE UTAMA</string>
+    <string name="placeholder_no_rating">—</string>
+    <string name="placeholder_top_genre">—</string>
+    <string name="cd_settings">Tetapan</string>
+
+    <!-- Settings Fragment -->
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_subtitle">Suaikan pengalaman anda</string>
+    <string name="settings_section_accessibility">AKSESIBILITI</string>
+    <string name="settings_language_title">Bahasa</string>
+    <string name="settings_language_subtitle">Tukar antara Bahasa Inggeris dan Bahasa Melayu</string>
+    <string name="settings_mode_title">Mod Terang</string>
+    <string name="settings_mode_subtitle">Tukar antara tema terang dan gelap</string>
+    <string name="settings_info">Tetapan disimpan secara automatik dan kekal merentasi sesi.</string>
+    <string name="cd_info">Info</string>
+
+    <!-- Menu pilihan genre -->
+    <string-array name="genres">
+        <item>Action</item>
+        <item>Adventure</item>
+        <item>Animation</item>
+        <item>Comedy</item>
+        <item>Crime</item>
+        <item>Documentary</item>
+        <item>Drama</item>
+        <item>Fantasy</item>
+        <item>Horror</item>
+        <item>Mystery</item>
+        <item>Romance</item>
+        <item>Sci-Fi</item>
+        <item>Thriller</item>
+        <item>Western</item>
+    </string-array>
+
+    <!-- Penerangan konten -->
+    <string name="cd_avatar">Avatar pengguna</string>
+    <string name="cd_status_bar">Bar aksen status</string>
+    <string name="zero">0</string>
+
+</resources>

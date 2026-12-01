@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">WatchList</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Fragment -->
+    <string name="label_my_collection">My Collection</string>
+    <string name="hint_search">Search titles…</string>
+    <string name="empty_state">No movies yet.\nTap Add to get started.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_plan">Plan to Watch</string>
+    <string name="filter_progress">In Progress</string>
+    <string name="filter_completed">Completed</string>
+    <string name="btn_add">Add</string>
+
+    <!-- Add / Edit Fragment -->
+    <string name="title_add_movie">Add Movie</string>
+    <string name="title_edit_movie">Edit Entry</string>
+    <string name="subtitle_add">Fill in the details below</string>
+    <string name="label_back">Back</string>
+    <string name="hint_title">Title *</string>
+    <string name="hint_director">Director</string>
+    <string name="hint_year">Year</string>
+    <string name="hint_genre">Genre</string>
+    <string name="hint_poster_url">Poster URL (optional)</string>
+    <string name="hint_notes">Personal notes</string>
+    <string name="label_status">STATUS</string>
+    <string name="label_rating">RATING</string>
+    <string name="chip_plan_to_watch">Plan to Watch</string>
+    <string name="chip_in_progress">In Progress</string>
+    <string name="chip_completed">Completed</string>
+    <string name="btn_save">Save to Collection</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="btn_delete_entry">Delete Entry</string>
+    <string name="error_title_required">Title is required</string>
+    <string name="toast_added">Added successfully</string>
+    <string name="toast_updated">Updated successfully</string>
+    <string name="toast_deleted">Deleted</string>
+    <string name="hint_save_info">Your movie will be saved to Firebase and synced instantly.</string>
+
+    <!-- Detail Fragment -->
+    <string name="label_rating_detail">RATING</string>
+    <string name="label_status_detail">STATUS</string>
+    <string name="label_stars_detail">STARS</string>
+    <string name="label_genre_section">GENRE</string>
+    <string name="label_notes_section">PERSONAL NOTES</string>
+    <string name="label_added_on">ADDED ON</string>
+    <string name="placeholder_no_notes">No notes added.</string>
+    <string name="placeholder_no_genre">—</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_poster">Movie poster</string>
+    <!-- Detail Fragment — Share video -->
+    <string name="btn_share">Share</string>
+    <string name="share_template">🎬 %1$s\nDirector: %2$s\nGenre: %3$s\nStatus: %4$s\nRating: %5$s ⭐\n\nShared from WatchList</string>
+    <string name="unknown">Unknown</string>
+    <string name="not_rated">Not rated</string>
+
+    <!-- Status labels -->
+    <string name="status_watched">Watched</string>
+    <string name="status_watching">Watching</string>
+    <string name="status_want">Want</string>
+
+    <!-- Profile Fragment -->
+    <string name="label_your_stats">Your Stats</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_name">Jonathan T.</string>
+    <string name="profile_handle">@jtookg</string>
+    <string name="profile_since">Tracking since Jan 2024</string>
+    <string name="profile_initials">JT</string>
+    <string name="stat_total">TOTAL</string>
+    <string name="stat_watched">WATCHED</string>
+    <string name="stat_watching">WATCHING</string>
+    <string name="stat_avg_rating">AVG RATING</string>
+    <string name="stat_plan">PLAN TO WATCH</string>
+    <string name="stat_plan_suffix">movies in your watchlist</string>
+    <string name="label_top_genres">TOP GENRES</string>
+    <string name="placeholder_no_rating">—</string>
+    <string name="placeholder_top_genre">—</string>
+    <string name="cd_settings">Settings</string>
+
+    <!-- Settings Fragment -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Customise your experience</string>
+    <string name="settings_section_accessibility">ACCESSIBILITY</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_subtitle">Switch between English and Malay</string>
+    <string name="settings_mode_title">Light Mode</string>
+    <string name="settings_mode_subtitle">Switch between light and dark theme</string>
+    <string name="settings_info">Settings are saved automatically and persist across sessions.</string>
+    <string name="cd_info">Info</string>
+
+    <!-- Genre dropdown options -->
+    <string-array name="genres">
+        <item>Action</item>
+        <item>Adventure</item>
+        <item>Animation</item>
+        <item>Comedy</item>
+        <item>Crime</item>
+        <item>Documentary</item>
+        <item>Drama</item>
+        <item>Fantasy</item>
+        <item>Horror</item>
+        <item>Mystery</item>
+        <item>Romance</item>
+        <item>Sci-Fi</item>
+        <item>Thriller</item>
+        <item>Western</item>
+    </string-array>
+
+    <!-- Content descriptions -->
+    <string name="cd_avatar">User avatar</string>
+    <string name="cd_status_bar">Status accent bar</string>
+    <string name="zero">0</string>
+
+</resources>

@@ -1,0 +1,27 @@
+# Android Studio / machine-specific settings
+.idea/
+*.iml
+local.properties
+
+# Generated files and caches
+.gradle/
+.kotlin/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Firebase project configuration / private credentials
+google-services.json
+*service-account*.json
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
